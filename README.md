@@ -1,3 +1,5 @@
+
+
 # 多媒体内容分析与处理 API
 
 一个基于 FastAPI 的综合性多媒体内容分析与处理 API 服务，支持社交媒体内容解析、证件照处理、图像修复、YouTube视频下载等功能。
@@ -113,7 +115,7 @@ source .venv/bin/activate  # Linux/Mac
 pip install -r requirements.txt
 ```
 
-5. 启动开发服务器：
+4. 启动开发服务器：
 ```bash
 # 使用默认配置启动
 python start_server.py
